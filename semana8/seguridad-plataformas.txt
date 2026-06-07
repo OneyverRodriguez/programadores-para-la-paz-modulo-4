@@ -1,0 +1,9 @@
+1. Realizar copias de seguridad constantes: Programar respaldos automáticos de la base de datos para garantizar la recuperación rápida de la información ante cualquier falla técnica.
+
+2. Validar la entrada de datos: Filtra estrictamente toda la información que los usuarios envían al servidor Node.js para bloquear ataques o inyecciones de código malicioso.
+
+3. Configurar la expiración de sesiones: Fuerza el cierre automático de las cuentas inactivas después de un tiempo establecido para prevenir accesos no autorizados desde dispositivos desatendidos.
+
+4. Implementar autenticación de dos pasos: Añade una capa adicional de verificación en el inicio de sesión para impedir el acceso de terceros, incluso si descubren la contraseña.
+
+5. Actualizar dependencias de software: Revisar y actualizar de forma periódica los paquetes y librerías del código fuente para aplicar parches de seguridad y cerrar vulnerabilidades conocidas.

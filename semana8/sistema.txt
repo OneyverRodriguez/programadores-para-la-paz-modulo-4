@@ -1,0 +1,30 @@
+1. El comando uname -a muestra la información detallada del sistema operativo y el hardware de la máquina.
+
+Respuesta: Linux VivoBook-ASUSLaptop 6.6.114.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Mon Dec  1 20:46:23 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+
+- Linux: Es el nombre del núcleo (kernel) del sistema operativo.
+
+- VivoBook-ASUSLaptop: Es el nombre asignado a tu equipo en la red (hostname).
+
+- 6.6.114.1-microsoft-standard-WSL2: Es la versión específica del kernel. La terminación WSL2 indica que estás ejecutando el Subsistema de Windows para Linux (es decir, una instancia de Linux corriendo nativamente dentro de Windows).
+
+- #1 SMP PREEMPT_DYNAMIC Mon Dec 1...: Son los detalles de construcción (compilación) del kernel. Indica que soporta multiprocesamiento simétrico (SMP) y la fecha exacta en la que se generó esta versión.
+
+- x86_64 x86_64 x86_64: Confirma que la arquitectura del hardware, el tipo de procesador y la plataforma del sistema son de 64 bits.
+
+- GNU/Linux: Es el nombre oficial del sistema operativo.
+
+2. El comando whoami muestra el nombre de la cuenta de usuario que está ejecutando la sesión actual en la terminal.
+
+Respuesta: orodriguezn@VivoBook-ASUSLaptop:~$ whoami
+orodriguezn
+
+- orodriguezn: Es el nombre de usuario activo en el sistema.
+
+Este comando es útil para confirmar rápidamente con qué identidad y nivel de permisos estamos operando dentro del entorno Linux.
+
+Cuando administramos un  servidor, es útil conocer la información de estos comandos considerando lo siguiente:
+ 
+- uname -a: Nos sirve para tener claro el tipo de sistema y la arquitectura exacta que estás manejando. Así nos aseguramos de instalar únicamente programas compatibles y de saber qué actualizaciones necesitas aplicar.
+
+whoami: Nos confirma con qué usuario estamos trabajando en ese instante. Es un chequeo rápido de seguridad para confirmar que tenemos los permisos necesarios para hacer nuestro trabajo, y evitar dañar algo por estar conectado como administrador (root) sin darnos cuenta. 
