@@ -1,56 +1,108 @@
 # programadores-para-la-paz-modulo-4
-Repositorio para los materiales y ejercicios del Módulo 4 del programa "Programadores para la Paz".
 
-Tabla de contenidos
--------------------
-- Descripción
-- Estructura del repositorio
-- Cómo usar este repositorio
-- Contribuir
-- Licencia
+Repositorio de materiales, ejercicios y reflexiones del Modulo 4 del programa "Programadores para la Paz".
 
-Descripción
------------
-Este repositorio contiene apuntes, ejercicios y actividades del Módulo 4 del programa "Programadores para la Paz". Su objetivo es centralizar los recursos y facilitar su consulta y actualización.
+## Tabla de contenidos
 
-Estructura del repositorio
---------------------------
-- `semana8/` : Material y archivos de la semana 8 (preguntas, reflexiones y notas sobre seguridad).
-  - `preguntas-semana8.txt`
-  - `reflexion-semana8.txt`
-  - `seguridad-plataformas.txt`
-  - `sistema.txt`
-  - `seguridad/`
-	- `buenas-practicas.txt`
+- [Descripcion](#descripcion)
+- [Objetivo del repositorio](#objetivo-del-repositorio)
+- [Estructura del proyecto](#estructura-del-proyecto)
+- [Resumen por semana](#resumen-por-semana)
+- [Ejecucion del servidor (semana 9)](#ejecucion-del-servidor-semana-9)
+- [Uso rapido en PowerShell](#uso-rapido-en-powershell)
+- [Contribuciones](#contribuciones)
+- [Licencia](#licencia)
+- [Contacto](#contacto)
 
-Resumen de los archivos en `semana8/`
------------------------------------
-- `preguntas-semana8.txt`: Contiene las preguntas y respuestas de la semana 8. Respuestas registradas: Pregunta 1: B; Pregunta 2: A; Pregunta 3: B; Pregunta 4: B.
-- `reflexion-semana8.txt`: Reflexión sobre por qué la seguridad digital es importante en plataformas comunitarias; destaca la protección de las personas y la confianza en procesos participativos.
-- `seguridad-plataformas.txt`: Lista de recomendaciones prácticas para proteger plataformas (copias de seguridad, validación de entradas en Node.js, expiración de sesiones, autenticación en dos pasos, actualización de dependencias).
-- `sistema.txt`: Explicación y ejemplos de comandos básicos para inspeccionar el sistema (`uname -a`, `whoami`) con interpretaciones de la salida y consejos para administración segura.
-- `seguridad/buenas-practicas.txt`: Buenas prácticas para usuarios (activar verificación en 2 pasos, detenerse antes de abrir enlaces desconocidos, minimizar datos compartidos). Nota: este archivo contiene algunos caracteres con problemas de codificación; es recomendable abrirlo con un editor que detecte la codificación (por ejemplo UTF-8) y corregir los caracteres si es necesario.
+## Descripcion
 
-Cómo usar este repositorio
---------------------------
-- Para ver los archivos desde PowerShell (Windows):
+Este repositorio centraliza actividades del modulo relacionadas con seguridad digital, administracion basica del sistema y fundamentos de servidores con Node.js y Express.
+
+## Objetivo del repositorio
+
+- Organizar los entregables por semana.
+- Facilitar la consulta de respuestas, reflexiones y practicas.
+- Mantener una base comun de aprendizaje para trabajo colaborativo.
+
+## Estructura del proyecto
+
+```text
+programadores-para-la-paz-modulo-4/
+|- README.md
+|- semana8/
+|  |- preguntas-semana8.txt
+|  |- reflexion-semana8.txt
+|  |- seguridad-plataformas.txt
+|  |- sistema.txt
+|  \- seguridad/
+|     \- buenas-practicas.txt
+\- semana9/
+   |- componentes-servidor.txt
+   |- ejecucion-servidor.txt
+   |- preguntas-semana9.txt
+   |- reflexion-semana9.txt
+   |- server.js
+   |- package.json
+   |- package-lock.json
+   \- node_modules/
+```
+
+## Resumen por semana
+
+### Semana 8
+
+- `semana8/preguntas-semana8.txt`: contiene respuestas del cuestionario (1:B, 2:A, 3:B, 4:B).
+- `semana8/reflexion-semana8.txt`: reflexion sobre la importancia de la seguridad digital en comunidades.
+- `semana8/seguridad-plataformas.txt`: medidas de proteccion como respaldos, validacion de entradas, expiracion de sesiones, 2FA y actualizacion de dependencias.
+- `semana8/sistema.txt`: explicacion de los comandos `uname -a` y `whoami` para entender entorno y usuario activo.
+- `semana8/seguridad/buenas-practicas.txt`: recomendaciones para usuarios; el archivo presenta problemas de codificacion en algunos caracteres.
+
+### Semana 9
+
+- `semana9/preguntas-semana9.txt`: respuestas del cuestionario (1:B, 2:B, 3:B, 4:A).
+- `semana9/componentes-servidor.txt`: descripcion de componentes clave de un entorno servidor (sistema operativo, Node.js, `server.js`, puerto y logs).
+- `semana9/ejecucion-servidor.txt`: registro de ejecucion del servidor y comportamiento de rutas.
+- `semana9/reflexion-semana9.txt`: reflexion sobre la importancia de la estabilidad y seguridad en plataformas comunitarias.
+- `semana9/server.js`: servidor Express con dos rutas:
+  - `GET /` devuelve `Servidor activo y funcionando`.
+  - `GET /estado` devuelve un JSON con:
+    - `estado: "Servidor funcionando"`
+    - `servicio: "API comunitaria"`
+
+## Ejecucion del servidor (semana 9)
+
+Desde la carpeta `semana9/`:
+
+```powershell
+npm install
+node .\server.js
+```
+
+Luego se puede probar en el navegador:
+
+- `http://localhost:3000/`
+- `http://localhost:3000/estado`
+
+## Uso rapido en PowerShell
 
 ```powershell
 Get-ChildItem -Recurse -Force
 Get-Content .\semana8\preguntas-semana8.txt -Raw
+Get-Content .\semana9\componentes-servidor.txt -Raw
+Get-Content .\semana9\ejecucion-servidor.txt -Raw
 ```
 
-- Abra los archivos con su editor preferido (por ejemplo, Visual Studio Code) para leer o editar el contenido.
+## Contribuciones
 
-Contribuir
-----------
-- Si quieres proponer cambios, crea una rama nueva con un nombre descriptivo, realiza los cambios y abre un Pull Request explicando las modificaciones.
-- Mantén el contenido en español y sigue la estructura de carpetas existente.
+- Crear una rama con nombre descriptivo.
+- Mantener el contenido en espanol y conservar la estructura de carpetas.
+- Abrir un Pull Request explicando el objetivo y el alcance de los cambios.
 
-Licencia
---------
-Este repositorio no especifica una licencia. Si deseas agregar una, crea un archivo `LICENSE` con la licencia elegida (por ejemplo, MIT).
+## Licencia
 
-Contacto
---------
-Para dudas o consultas, abre un issue en el repositorio o contacta al responsable del curso.
+El repositorio actualmente no incluye archivo de licencia.
+Si se desea, se puede agregar un archivo `LICENSE` (por ejemplo, MIT).
+
+## Contacto
+
+Para dudas o mejoras, abrir un issue en el repositorio o contactar al responsable del curso.
