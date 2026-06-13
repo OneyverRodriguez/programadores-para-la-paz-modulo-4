@@ -1,0 +1,23 @@
+Componentes de un entorno servidor, podemos identificar los siguientes elementos:
+
+1. Sistema operativo
+Es el software principal que administra el hardware y permite que el equipo funcione de manera ordenada.
+También coordina recursos como memoria, procesos y archivos para que los programas se ejecuten correctamente.
+
+2. Node.js
+Es un entorno que permite ejecutar JavaScript fuera del navegador, en el servidor.
+Se utiliza para crear servidores y aplicaciones del lado del backend de forma rápida y eficiente.
+
+3. Aplicación `server.js`
+Es el archivo donde se define y se inicia el servidor.
+Contiene la lógica principal para recibir solicitudes y enviar respuestas a los clientes.
+
+4. Puerto
+Es el canal por el que una aplicación recibe conexiones en una computadora.
+Permite que el servidor escuche peticiones, por ejemplo en el puerto 3000, sin confundirlas con otros servicios.
+
+5. Logs
+Son mensajes que muestra la aplicación para informar lo que está ocurriendo en tiempo real.
+Sirven para verificar el funcionamiento del servidor y detectar errores o eventos importantes.
+
+

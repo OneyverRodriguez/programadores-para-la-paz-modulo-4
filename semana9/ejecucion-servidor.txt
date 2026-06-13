@@ -1,0 +1,13 @@
+1. ¿Qué ocurre cuando ejecutamos node server.js?
+Respuesta: Cuando ejecutamos node server.js, se inicia el servidor web definido en el archivo server.js. El servidor comienza a escuchar las solicitudes entrantes en el puerto especificado en este caso, el puerto 3000 y responde a las solicitudes HTTP según la lógica implementada en el código del servidor.
+
+2. ¿Qué mensaje aparece en la terminal.?
+Respuesta: El mensaje que aparece en la terminal es "Servidor ejecutándose en puerto 3000". Esto indica que el servidor se ha iniciado correctamente y está listo para recibir solicitudes en el puerto 3000.
+
+3. ¿Qué sucede cuando visitas la ruta /estado.?
+Respuesta: Cuando visitamos la ruta /estado, el servidor responde con un objeto JSON que indica el estado del servicio. La respuesta recibida es:
+{
+	"estado": "Servidor funcionando",
+	"servicio": "API comunitaria"
+}
+Esto confirma que la ruta está activa y devuelve información sobre el funcionamiento del servidor.
